@@ -8,9 +8,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -26,8 +26,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -42,9 +42,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -58,9 +58,10 @@
       "80"
     ],
     "features": [
-      "SlowDNS",
       "BADVPN: 7200,446",
-      "WebSocket CDN"
+      "SlowDNS",
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -75,9 +76,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -92,9 +93,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -108,8 +109,8 @@
       "80"
     ],
     "features": [
-      "SlowDNS",
       "BADVPN: 7200,446",
+      "SlowDNS",
       "WebSocket CDN"
     ],
     "status": "Available",
@@ -125,9 +126,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -143,8 +144,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -160,8 +161,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Germany",
@@ -177,7 +178,7 @@
     "flag": ""
   },
   {
-    "name": "FREE SSH Tunnel Finland 1",
+    "name": "FREESSH TunnelFinland 1",
     "host": "fi1.vpnjantit.com",
     "ports": [
       "22",
@@ -186,8 +187,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Finland",
@@ -201,8 +202,8 @@
       "80"
     ],
     "features": [
-      "SlowDNS",
       "BADVPN: 7200,446",
+      "SlowDNS",
       "WebSocket CDN"
     ],
     "status": "Available",
@@ -210,7 +211,7 @@
     "flag": "https://www.vpnjantit.com/assets/bendera/finland.svg"
   },
   {
-    "name": "NewBUY YOUR OWN SERVER VPN",
+    "name": "NewBUY YOUR OWN SERVERVPN",
     "host": "",
     "ports": [],
     "features": [],
@@ -219,7 +220,7 @@
     "flag": ""
   },
   {
-    "name": "FREE SSH Tunnel Premium UK",
+    "name": "FREESSH TunnelPremium UK",
     "host": "premiuk.vpnjantit.com",
     "ports": [
       "22",
@@ -227,9 +228,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United Kingdom",
@@ -244,8 +245,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "United Kingdom",
@@ -261,8 +262,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United Kingdom",
@@ -278,8 +279,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United Kingdom",
@@ -295,7 +296,7 @@
     "flag": ""
   },
   {
-    "name": "FREE SSH Tunnel Netherlands 3",
+    "name": "FREESSH TunnelNetherlands 3",
     "host": "nl3.vpnjantit.com",
     "ports": [
       "22",
@@ -303,9 +304,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Netherlands",
@@ -321,9 +322,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Netherlands",
@@ -339,8 +340,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Netherlands",
@@ -356,15 +357,15 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "Netherlands",
     "flag": "https://www.vpnjantit.com/assets/bendera/netherlands.svg"
   },
   {
-    "name": "NewBUY YOUR OWN SERVER VPN",
+    "name": "NewBUY YOUR OWN SERVERVPN",
     "host": "",
     "ports": [],
     "features": [],
@@ -381,11 +382,11 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
-    "status": "Available",
+    "status": "Full",
     "country": "India",
     "flag": "https://www.vpnjantit.com/assets/bendera/india.svg"
   },
@@ -398,9 +399,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "India",
@@ -415,9 +416,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "India",
@@ -432,8 +433,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "India",
@@ -449,8 +450,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "India",
@@ -466,17 +467,16 @@
     "flag": ""
   },
   {
-    "name": "FREE SSH Tunnel Dedicated France 1",
+    "name": "FREESSH TunnelDedicated France 1",
     "host": "dfr1.vpnjantit.com",
     "ports": [
       "22",
       "80"
     ],
     "features": [
-      "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -492,8 +492,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -508,9 +508,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -525,9 +525,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -541,9 +541,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -560,8 +560,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "France",
@@ -576,8 +576,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "France",
@@ -593,7 +593,7 @@
     "flag": ""
   },
   {
-    "name": "FREE SSH Tunnel USA 1",
+    "name": "FREESSH TunnelUSA 1",
     "host": "usa1.vpnjantit.com",
     "ports": [
       "22",
@@ -601,8 +601,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "United States",
@@ -619,8 +619,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -635,9 +635,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -653,8 +653,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -670,8 +670,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -687,9 +687,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -703,9 +703,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -720,9 +720,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -735,8 +735,8 @@
       "80"
     ],
     "features": [
-      "SlowDNS",
       "BADVPN: 7200,446",
+      "SlowDNS",
       "WebSocket CDN"
     ],
     "status": "Available",
@@ -752,9 +752,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -769,8 +769,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "United States",
@@ -786,8 +786,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -802,8 +802,8 @@
     ],
     "features": [
       "SlowDNS",
-      "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "BADVPN: 446,7200",
+      "WebSocket CDN"
     ],
     "status": "Available",
     "country": "United States",
@@ -818,9 +818,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -836,8 +836,8 @@
     "features": [
       "BADVPN: 7200,446",
       "SlowDNS",
-      "UDP Custom",
-      "WebSocket CDN"
+      "WebSocket CDN",
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
@@ -852,9 +852,9 @@
     ],
     "features": [
       "SlowDNS",
-      "UDP Custom",
+      "BADVPN: 446,7200",
       "WebSocket CDN",
-      "BADVPN: 446,7200"
+      "UDP Custom"
     ],
     "status": "Available",
     "country": "United States",
